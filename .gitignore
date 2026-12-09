@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Data and credentials
+data/
+!src/pitchvision/data/
+!src/pitchvision/data/**
+kaggle_soccer_actions/
+soccer_events_data/
+*.zip
+kaggle.json
+.kaggle/
+
+# Generated outputs
+outputs/
+presentation_*.png
+*.log
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db

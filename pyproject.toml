@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pitchvision"
+version = "0.1.0"
+description = "Two-stream soccer event recognition with PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "huggingface-hub>=0.24",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "opencv-python-headless>=4.10",
+  "pandas>=2.2",
+  "scikit-learn>=1.5",
+  "seaborn>=0.13",
+  "torch>=2.2",
+  "torchvision>=0.17",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+pitchvision-train = "pitchvision.cli.train:main"
+pitchvision-evaluate = "pitchvision.cli.evaluate:main"
+pitchvision-demo = "pitchvision.cli.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
