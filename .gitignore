@@ -1,27 +1,33 @@
 # Python
 __pycache__/
-**/__pycache__/
 *.py[cod]
-.venv/
-venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.ipynb_checkpoints/
 *.egg-info/
+build/
+dist/
+pip-wheel-metadata/
 
-# Data and credentials
-data/
-!src/pitchvision/data/
-!src/pitchvision/data/**
-kaggle_soccer_actions/
-soccer_events_data/
-*.zip
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
 kaggle.json
 .kaggle/
 
-# Generated outputs
-outputs/
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated outputs
+/data/
+/kaggle_soccer_actions/
+/soccer_events_data/
+/checkpoints/
+/outputs/
+/runs/
 presentation_*.png
 *.log
 
